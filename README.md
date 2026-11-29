@@ -1,20 +1,26 @@
 # Inventory Management System (C++)
 
-This project is a memory-efficient inventory tracking system developed using **C++** and **Linked List** data structures. 
+> **Status: in development.** A small learning project for practicing linked lists, pointers and classes in C++.
 
-## 🚀 Why This Project?
-In large-scale operations, managing thousands of products requires efficient memory usage. Unlike standard arrays with fixed sizes, this system uses **dynamic memory allocation** to manage stock items as nodes, ensuring that the system only uses as much RAM as needed.
+A simple inventory tracker where each product is stored as a node in a singly linked list.
 
-## 🛠 Features
-- **Dynamic Node Creation:** Each product is a unique node in memory.
-- **O(1) Insertion:** New products are added to the list with constant time complexity.
-- **Pointer Management:** Manual control over memory addresses.
+## What it does now
+- Adds a product (ID, name, stock quantity) to the front of the list in O(1) time
+- Prints every product in the inventory
 
-## 💻 Tech Stack
-- **Language:** C++
-- **Concepts:** Data Structures (Linked Lists), Pointers, OOP (Classes & Objects).
+## Run
+```bash
+g++ -std=c++17 main.cpp -o inventory
+./inventory
+```
 
-## 📈 Future Enhancements
-- Adding a search function for specific Product IDs.
-- Implementing a delete function to remove out-of-stock items.
-- Sorting the inventory by product name or quantity.
+## Concepts practiced
+- Linked lists and pointers (`new`, `next`)
+- Classes and encapsulation
+
+## Planned
+- [ ] Free the nodes in a destructor (`delete`), so the program doesn't leak memory
+- [ ] Search a product by ID
+- [ ] Update stock and remove out-of-stock items
+- [ ] Sort by name or quantity
+- [ ] Read products from user input instead of hard-coded sample data
